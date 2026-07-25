@@ -1,0 +1,178 @@
+﻿@{
+    Layout = "_EmployerLayout";
+    ViewData["Title"] = "Employer Dashboard";
+}
+
+<div class="dashboard-header">
+
+    <div>
+        <h2>Welcome Back 👋</h2>
+        <p>Manage your company, jobs, and applicants from one place.</p>
+    </div>
+
+    <div>
+        <a asp-action="PostJob" class="btn btn-primary btn-lg">
+            <i class="bi bi-plus-circle"></i>
+            Post New Job
+        </a>
+    </div>
+
+</div>
+
+<div class="row mt-4">
+
+    <div class="col-lg-3 col-md-6 mb-4">
+
+        <div class="stat-card jobs">
+
+            <i class="bi bi-briefcase-fill"></i>
+
+            <h5>Total Jobs</h5>
+
+            <h2>24</h2>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-3 col-md-6 mb-4">
+
+        <div class="stat-card active">
+
+            <i class="bi bi-check-circle-fill"></i>
+
+            <h5>Active Jobs</h5>
+
+            <h2>18</h2>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-3 col-md-6 mb-4">
+
+        <div class="stat-card applicants">
+
+            <i class="bi bi-people-fill"></i>
+
+            <h5>Applicants</h5>
+
+            <h2>185</h2>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-3 col-md-6 mb-4">
+
+        <div class="stat-card shortlisted">
+
+            <i class="bi bi-star-fill"></i>
+
+            <h5>Shortlisted</h5>
+
+            <h2>36</h2>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="row">
+
+    <div class="col-lg-8">
+
+        <div class="dashboard-box">
+
+            <h4>Recent Jobs</h4>
+
+            <table class="table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Job</th>
+                        <th>Status</th>
+                        <th>Applicants</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Software Developer</td>
+
+                        <td><span class="badge bg-success">Active</span></td>
+
+                        <td>42</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>UI/UX Designer</td>
+
+                        <td><span class="badge bg-success">Active</span></td>
+
+                        <td>25</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>QA Engineer</td>
+
+                        <td><span class="badge bg-warning">Draft</span></td>
+
+                        <td>0</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-4">
+
+        <div class="dashboard-box">
+
+            <h4>Company Profile</h4>
+
+            <br>
+
+            <h5>Profile Completion</h5>
+
+            <div class="progress" style="height:18px;">
+
+                <div class="progress-bar bg-success"
+                     style="width:65%;">
+
+                    65%
+
+                </div>
+
+            </div>
+
+            <br>
+
+            <a asp-action="CompanyProfile"
+               class="btn btn-success w-100">
+
+                Complete Profile
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

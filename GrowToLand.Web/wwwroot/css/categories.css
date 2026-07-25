@@ -1,0 +1,51 @@
+﻿.categories-section {
+    background: #08111f;
+    padding: 100px 0;
+}
+
+.section-header h2 {
+    color: white;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.section-header p {
+    color: #94A3B8;
+    margin-bottom: 60px;
+}
+
+.section-tag {
+    color: #10B981;
+    font-weight: 600;
+}
+
+.category-card {
+    background: #111827;
+    border-radius: 20px;
+    padding: 40px 25px;
+    text-align: center;
+    transition: .35s;
+    border: 1px solid rgba(255,255,255,.06);
+    height: 100%;
+}
+
+    .category-card i {
+        font-size: 48px;
+        color: #10B981;
+        margin-bottom: 20px;
+    }
+
+    .category-card h4 {
+        color: white;
+        margin-bottom: 10px;
+    }
+
+    .category-card span {
+        color: #94A3B8;
+    }
+
+    .category-card:hover {
+        transform: translateY(-10px);
+        border-color: #10B981;
+        box-shadow: 0 20px 40px rgba(16,185,129,.20);
+    }

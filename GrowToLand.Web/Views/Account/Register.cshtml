@@ -1,0 +1,241 @@
+﻿@model GrowToLand.Application.ViewModels.RegisterViewModel
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="register-page">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="register-card">
+
+                    <h2>Create Your GrowToLand Account</h2>
+
+                    <p>Join thousands of professionals and employers.</p>
+
+                    <form asp-controller="Account" asp-action="Register" method="post" enctype="multipart/form-data">
+
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <div class="row">
+
+                            <div class="text-center mb-4">
+
+    <img id="profilePreview"
+         src="https://placehold.co/150x150/e5e7eb/6b7280?text=Photo"
+         class="rounded-circle border"
+         width="150"
+         height="150"
+         style="object-fit:cover;" />
+
+    <div class="mt-3">
+
+        <input type="file"
+               id="profileImage"
+               class="form-control"
+               accept="image/*" />
+
+    </div>
+
+</div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label>First Name</label>
+
+                                <input asp-for="FirstName"
+                                       class="form-control"
+                                       placeholder="First Name" />
+
+                                <span asp-validation-for="FirstName" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label>Last Name</label>
+
+                                <input asp-for="LastName"
+                                       class="form-control"
+                                       placeholder="Last Name" />
+
+                                <span asp-validation-for="LastName" class="text-danger"></span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                        <label>Email Address</label>
+
+                            <input asp-for="Email"
+                                   id="email"
+                                   class="form-control"
+                                   placeholder="Enter Email" />
+
+                            <span asp-validation-for="Email" class="text-danger"></span>
+
+                            <small id="emailValidation" class="fw-bold mt-2 d-block"></small>
+
+                        </div>
+
+                       <div class="mb-3">
+
+                <label>Mobile Number</label>
+
+                            <input asp-for="MobileNumber"
+                                   id="mobile"
+                                   maxlength="10"
+                                   class="form-control"
+                                   placeholder="Enter 10-digit Mobile Number" />
+
+                            <span asp-validation-for="MobileNumber" class="text-danger"></span>
+
+                            <small id="mobileValidation" class="fw-bold mt-2 d-block"></small>
+
+                </div>
+
+                <div class="mb-3">
+
+                        <label>Date of Birth</label>
+
+                            <input asp-for="DateOfBirth"
+                                   id="dob"
+                                   type="date"
+                                   class="form-control" />
+
+                            <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+
+                            <small id="dobValidation" class="fw-bold mt-2 d-block"></small>
+
+                </div>
+
+                        <div class="row">
+
+                         <div class="col-md-6 mb-3">
+
+                            <label>Password</label>
+
+                                 <div class="input-group">
+
+                                    <input asp-for="Password"
+                                           type="password"
+                                           id="registerPassword"
+                                           class="form-control"
+                                           placeholder="Password" />
+
+                                    <span asp-validation-for="Password" class="text-danger"></span>
+
+                                            <button class="btn btn-outline-secondary"
+                                                    type="button"
+                                                    id="toggleRegisterPassword">
+
+                                                <i class="bi bi-eye"></i>
+
+                                            </button>
+
+                                </div>
+
+    <small id="passwordStrength" class="mt-2 d-block fw-bold"></small>
+
+    <div class="password-rules mt-3">
+
+        <div id="ruleLength">❌ Minimum 8 characters</div>
+
+        <div id="ruleUpper">❌ One uppercase letter</div>
+
+        <div id="ruleLower">❌ One lowercase letter</div>
+
+        <div id="ruleNumber">❌ One number</div>
+
+        <div id="ruleSpecial">❌ One special character</div>
+
+    </div>
+
+</div>
+
+                          <div class="col-md-6 mb-3">
+
+    <label>Confirm Password</label>
+
+    <div class="input-group">
+
+                                    <input asp-for="ConfirmPassword"
+                                           type="password"
+                                           id="confirmPassword"
+                                           class="form-control"
+                                           placeholder="Confirm Password" />
+
+                                    <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+
+        <button class="btn btn-outline-secondary"
+                type="button"
+                id="toggleConfirmPassword">
+
+            <i class="bi bi-eye"></i>
+
+        </button>
+
+    </div>
+
+    <small id="passwordMatch" class="fw-bold mt-2 d-block"></small>
+
+</div>
+
+                        </div>
+
+                        <div class="mb-4">
+
+                            <label>Register As</label>
+
+                            <select asp-for="UserType" class="form-select">
+                                <option value="Candidate">Job Seeker</option>
+                                <option value="Employer">Employer / HR</option>
+                            </select>
+
+                            <span asp-validation-for="UserType" class="text-danger"></span>
+
+                                <option>Job Seeker</option>
+
+                                <option>Employer / HR</option>
+
+                          <!-- </select> -->
+
+                        </div>
+
+                        <button type="submit" class="btn btn-register-main w-100">
+
+                            Create Account
+
+                        </button>
+
+                    </form>
+
+                    <hr>
+
+                    <div class="text-center">
+
+                        Already have an account?
+
+                        <a asp-action="Login">
+
+                            Login
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

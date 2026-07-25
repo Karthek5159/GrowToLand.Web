@@ -1,0 +1,93 @@
+﻿.featured-jobs {
+    background: #0B1120;
+    padding: 100px 0;
+}
+
+.job-card {
+    background: #111827;
+    border-radius: 22px;
+    padding: 30px;
+    border: 1px solid rgba(255,255,255,.06);
+    transition: .35s;
+    height: 100%;
+}
+
+    .job-card:hover {
+        transform: translateY(-8px);
+        border-color: #10B981;
+        box-shadow: 0 20px 40px rgba(16,185,129,.18);
+    }
+
+.job-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.company-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    background: #10B98122;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    color: #10B981;
+}
+
+.job-type {
+    background: #2563EB;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+    .job-type.remote {
+        background: #10B981;
+    }
+
+.job-card h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.company-name {
+    color: #94A3B8;
+}
+
+.job-tags {
+    margin: 25px 0;
+}
+
+    .job-tags span {
+        display: inline-block;
+        margin: 5px;
+        padding: 8px 14px;
+        background: #1F2937;
+        color: #CBD5E1;
+        border-radius: 30px;
+        font-size: 13px;
+    }
+
+.job-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    .job-footer strong {
+        color: #10B981;
+        font-size: 22px;
+    }
+
+.apply-btn {
+    padding: 10px 24px;
+    background: linear-gradient(90deg,#10B981,#2563EB);
+    color: white;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+}

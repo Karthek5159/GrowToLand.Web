@@ -1,0 +1,114 @@
+﻿@model IEnumerable<GrowToLand.Web.ViewModels.JobListViewModel>
+
+@{
+    Layout = "_EmployerLayout";
+    ViewData["Title"] = "Manage Jobs";
+}
+
+<div class="container-fluid">
+
+    <h2 class="mb-4">
+        Manage Jobs
+    </h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+
+            No jobs found.
+
+            <br /><br />
+
+            <a asp-action="PostJob"
+               class="btn btn-primary">
+
+                Post Your First Job
+
+            </a>
+
+        </div>
+    }
+    else
+    {
+        <table class="table table-bordered table-hover align-middle">
+
+            <thead class="table-dark">
+
+                <tr>
+
+                    <th>Job Title</th>
+
+                    <th>Category</th>
+
+                    <th>Location</th>
+
+                    <th>Vacancy</th>
+
+                    <th>Status</th>
+
+                    <th>Posted</th>
+
+                    <th width="220">Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                @foreach (var job in Model)
+                {
+                    <tr>
+
+                        <td>@job.JobTitle</td>
+
+                        <td>@job.JobCategory</td>
+
+                        <td>@job.City, @job.State</td>
+
+                        <td>@job.Vacancy</td>
+
+                        <td>
+
+                            @if (job.IsPublished)
+                            {
+                                <span class="badge bg-success">
+                                    Published
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-warning text-dark">
+                                    Draft
+                                </span>
+                            }
+
+                        </td>
+
+                        <td>@job.CreatedDate.ToString("dd MMM yyyy")</td>
+
+                        <td>
+
+                            <a class="btn btn-sm btn-primary">
+                                Edit
+                            </a>
+
+                            <a class="btn btn-sm btn-danger">
+                                Delete
+                            </a>
+
+                            <a class="btn btn-sm btn-info text-white">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+                }
+
+            </tbody>
+
+        </table>
+    }
+
+</div>

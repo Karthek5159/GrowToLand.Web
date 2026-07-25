@@ -1,0 +1,21 @@
+﻿.topbar {
+    background: white;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 35px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.05);
+}
+
+    .topbar h4 {
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-weight: 600;
+}

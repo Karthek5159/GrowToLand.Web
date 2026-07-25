@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="GrowToLand.Application/GrowToLand.Application.csproj" Id="5b336bc4-f352-4e92-96b7-5728832b1dd7" />
+  <Project Path="GrowToLand.Core/GrowToLand.Core.csproj" Id="cd6ec9e6-2ad7-4e33-8ba5-725d04d9e94a" />
+  <Project Path="GrowToLand.Infrastructure/GrowToLand.Infrastructure.csproj" Id="80b5b73c-bd11-4410-a746-e831586e4eff" />
+  <Project Path="GrowToLand.Shared/GrowToLand.Shared.csproj" Id="ce6b61d1-924c-426f-bcec-d11e3a735701" />
+  <Project Path="GrowToLand.Web/GrowToLand.Web.csproj" />
+</Solution>

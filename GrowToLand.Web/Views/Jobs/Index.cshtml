@@ -1,0 +1,245 @@
+﻿@{
+    ViewData["Title"] = "Jobs";
+}
+
+<section class="jobs-page">
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="jobs-header text-center mb-5">
+
+            <h1>Find Your Dream Job</h1>
+
+            <p>
+                Explore thousands of verified jobs from top companies.
+            </p>
+
+        </div>
+
+        <div class="row">
+
+            <!-- ========================= -->
+            <!-- LEFT FILTER SECTION -->
+            <!-- ========================= -->
+
+            <div class="col-lg-3">
+
+                <div class="filter-box">
+
+                    <h4>Search Filters</h4>
+
+                    <hr />
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Keyword
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Developer">
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Location
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Hyderabad">
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Experience
+                        </label>
+
+                        <select class="form-select">
+
+                            <option>Any</option>
+                            <option>Fresher</option>
+                            <option>1 - 3 Years</option>
+                            <option>3 - 5 Years</option>
+                            <option>5+ Years</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Job Type
+                        </label>
+
+                        <select class="form-select">
+
+                            <option>All</option>
+                            <option>Full Time</option>
+                            <option>Part Time</option>
+                            <option>Internship</option>
+                            <option>Remote</option>
+
+                        </select>
+
+                    </div>
+
+                    <button class="btn btn-success w-100">
+
+                        Search Jobs
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- ========================= -->
+            <!-- JOB LIST -->
+            <!-- ========================= -->
+
+            <div class="col-lg-9">
+
+                <!-- Job Card 1 -->
+
+                <div class="job-item mb-4">
+
+                    <div class="row align-items-center">
+
+                        <div class="col-md-8">
+
+                            <h3>.NET Full Stack Developer</h3>
+
+                            <p>
+
+                                Microsoft • Hyderabad • ₹18 LPA
+
+                            </p>
+
+                            <span class="badge bg-success">
+                                Full Time
+                            </span>
+
+                            <span class="badge bg-primary">
+                                Hybrid
+                            </span>
+
+                        </div>
+
+                        <div class="col-md-4 text-end">
+
+                            <a asp-controller="Jobs"
+                               asp-action="Details"
+                               asp-route-id="1"
+                               class="btn btn-success">
+
+                                View Details
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Job Card 2 -->
+
+                <div class="job-item mb-4">
+
+                    <div class="row align-items-center">
+
+                        <div class="col-md-8">
+
+                            <h3>ASP.NET Core Developer</h3>
+
+                            <p>
+
+                                Google • Bengaluru • ₹22 LPA
+
+                            </p>
+
+                            <span class="badge bg-success">
+                                Full Time
+                            </span>
+
+                            <span class="badge bg-info">
+                                Remote
+                            </span>
+
+                        </div>
+
+                        <div class="col-md-4 text-end">
+
+                            <a asp-controller="Jobs"
+                               asp-action="Details"
+                               asp-route-id="2"
+                               class="btn btn-success">
+
+                                View Details
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Job Card 3 -->
+
+                <div class="job-item">
+
+                    <div class="row align-items-center">
+
+                        <div class="col-md-8">
+
+                            <h3>Azure Cloud Engineer</h3>
+
+                            <p>
+
+                                Amazon • Chennai • ₹25 LPA
+
+                            </p>
+
+                            <span class="badge bg-success">
+                                Full Time
+                            </span>
+
+                            <span class="badge bg-warning text-dark">
+                                On-Site
+                            </span>
+
+                        </div>
+
+                        <div class="col-md-4 text-end">
+
+                            <a asp-controller="Jobs"
+                               asp-action="Details"
+                               asp-route-id="3"
+                               class="btn btn-success">
+
+                                View Details
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

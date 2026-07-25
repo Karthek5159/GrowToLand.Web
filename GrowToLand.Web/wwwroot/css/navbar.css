@@ -1,0 +1,65 @@
+﻿.gtl-navbar {
+    background: #0B1120;
+    height: 90px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.25);
+}
+
+.logo {
+    font-size: 46px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.green {
+    color: #10B981;
+}
+
+.white {
+    color: #ffffff;
+}
+
+.blue {
+    color: #2563EB;
+}
+
+.navbar-nav {
+    gap: 18px;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 16px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+    .nav-link:hover {
+        color: #10B981 !important;
+    }
+
+.btn-login {
+    border: 2px solid #2563EB;
+    color: #ffffff;
+    border-radius: 40px;
+    padding: 10px 28px;
+    font-weight: 600;
+}
+
+    .btn-login:hover {
+        background: #2563EB;
+        color: white;
+    }
+
+.btn-register {
+    background: linear-gradient(90deg,#10B981,#2563EB);
+    color: white;
+    border-radius: 40px;
+    padding: 10px 30px;
+    font-weight: 600;
+}
+
+    .btn-register:hover {
+        color: white;
+        transform: translateY(-2px);
+    }

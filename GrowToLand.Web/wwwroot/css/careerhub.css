@@ -1,0 +1,46 @@
+﻿.career-hub {
+    background: #08111f;
+    padding: 100px 0;
+}
+
+.career-card {
+    background: #111827;
+    border-radius: 22px;
+    padding: 35px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,.06);
+    transition: .35s;
+    height: 100%;
+}
+
+    .career-card:hover {
+        transform: translateY(-8px);
+        border-color: #10B981;
+        box-shadow: 0 20px 45px rgba(16,185,129,.18);
+    }
+
+    .career-card i {
+        font-size: 50px;
+        color: #10B981;
+        margin-bottom: 20px;
+    }
+
+    .career-card h4 {
+        color: white;
+        margin-bottom: 15px;
+    }
+
+    .career-card p {
+        color: #94A3B8;
+        min-height: 60px;
+    }
+
+    .career-card a {
+        color: #10B981;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+        .career-card a:hover {
+            color: #2563EB;
+        }

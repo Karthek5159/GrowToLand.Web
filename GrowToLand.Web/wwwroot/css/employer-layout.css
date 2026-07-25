@@ -1,0 +1,18 @@
+﻿body {
+    background: #F8FAFC;
+    font-family: 'Poppins',sans-serif;
+}
+
+.dashboard-wrapper {
+    display: flex;
+}
+
+.dashboard-content {
+    margin-left: 270px;
+    width: calc(100% - 270px);
+    min-height: 100vh;
+}
+
+.dashboard-body {
+    padding: 40px;
+}

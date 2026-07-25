@@ -1,0 +1,57 @@
+﻿.community-section {
+    background: #0B1120;
+    padding: 100px 0;
+}
+
+.community-card {
+    background: #111827;
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,.06);
+    transition: .35s;
+    height: 100%;
+}
+
+    .community-card:hover {
+        transform: translateY(-10px);
+        border-color: #10B981;
+        box-shadow: 0 18px 45px rgba(16,185,129,.20);
+    }
+
+.community-icon {
+    width: 80px;
+    height: 80px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#10B981,#2563EB);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+    .community-icon i {
+        color: white;
+        font-size: 34px;
+    }
+
+.community-card h4 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.community-card p {
+    color: #94A3B8;
+    min-height: 70px;
+}
+
+.community-card a {
+    color: #10B981;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+    .community-card a:hover {
+        color: #2563EB;
+    }

@@ -1,0 +1,61 @@
+﻿.trusted-companies {
+    background: #0B1120;
+    padding: 90px 0;
+    overflow: hidden;
+}
+
+.section-title span {
+    color: #10B981;
+    font-weight: 600;
+}
+
+.section-title h2 {
+    color: white;
+    margin-top: 12px;
+    margin-bottom: 50px;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.company-slider {
+    overflow: hidden;
+    position: relative;
+}
+
+.company-track {
+    display: flex;
+    width: max-content;
+    animation: scrollCompanies 30s linear infinite;
+}
+
+.company-card {
+    width: 220px;
+    height: 110px;
+    margin: 0 15px;
+    border-radius: 18px;
+    background: #111827;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    border: 1px solid rgba(255,255,255,.08);
+    transition: .35s;
+}
+
+    .company-card:hover {
+        transform: translateY(0px);
+        border-color: #10B981;
+    }
+
+@keyframes scrollCompanies {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}

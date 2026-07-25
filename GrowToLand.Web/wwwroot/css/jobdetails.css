@@ -1,0 +1,36 @@
+﻿.job-details-page {
+    background: #08111f;
+    padding: 80px 0;
+    min-height: 100vh;
+}
+
+.job-details-card {
+    background: #111827;
+    padding: 50px;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,.05);
+}
+
+    .job-details-card h1 {
+        color: white;
+    }
+
+    .job-details-card h3 {
+        color: #10B981;
+        margin-top: 35px;
+    }
+
+    .job-details-card p,
+    .job-details-card li {
+        color: #CBD5E1;
+        line-height: 1.8;
+    }
+
+.skills span {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 18px;
+    border-radius: 25px;
+    background: #1F2937;
+    color: white;
+}

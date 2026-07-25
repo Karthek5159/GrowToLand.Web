@@ -1,0 +1,363 @@
+﻿@model GrowToLand.Web.ViewModels.JobViewModel
+
+@{
+    Layout = "_EmployerLayout";
+    ViewData["Title"] = "Post Job";
+}
+
+<div class="container-fluid">
+
+    <div class="dashboard-box">
+
+        <h2 class="mb-4">
+            Create New Job
+        </h2>
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">
+                @TempData["Success"]
+            </div>
+        }
+
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">
+                @TempData["Error"]
+            </div>
+        }
+
+        <form asp-action="PostJob" method="post">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">Basic Information</h5>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="JobTitle"></label>
+                            <input asp-for="JobTitle" class="form-control" />
+                            <span asp-validation-for="JobTitle" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="JobCategory"></label>
+                            <select asp-for="JobCategory" class="form-select">
+                                <option value="">Select Category</option>
+                                <option>Software Development</option>
+                                <option>Data Science</option>
+                                <option>Artificial Intelligence</option>
+                                <option>Cyber Security</option>
+                                <option>Cloud Computing</option>
+                                <option>Networking</option>
+                                <option>Testing / QA</option>
+                                <option>UI / UX Design</option>
+                                <option>DevOps</option>
+                                <option>Technical Support</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="EmploymentType"></label>
+                            <select asp-for="EmploymentType" class="form-select">
+                                <option>Full Time</option>
+                                <option>Part Time</option>
+                                <option>Internship</option>
+                                <option>Contract</option>
+                                <option>Freelance</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="WorkMode"></label>
+                            <select asp-for="WorkMode" class="form-select">
+                                <option>On Site</option>
+                                <option>Remote</option>
+                                <option>Hybrid</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="ExperienceLevel"></label>
+                            <select asp-for="ExperienceLevel" class="form-select">
+                                <option>Fresher</option>
+                                <option>0-2 Years</option>
+                                <option>2-5 Years</option>
+                                <option>5-10 Years</option>
+                                <option>10+ Years</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="card shadow-sm mb-4">
+
+    <div class="card-header bg-success text-white">
+
+        <h5 class="mb-0">
+
+            Salary Information
+
+        </h5>
+
+    </div>
+
+    <div class="card-body">
+
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+
+                <label asp-for="MinimumSalary"></label>
+
+                <input asp-for="MinimumSalary"
+                       class="form-control"
+                       placeholder="Minimum Salary" />
+
+            </div>
+
+            <div class="col-md-4 mb-3">
+
+                <label asp-for="MaximumSalary"></label>
+
+                <input asp-for="MaximumSalary"
+                       class="form-control"
+                       placeholder="Maximum Salary" />
+
+            </div>
+
+            <div class="col-md-4 mb-3">
+
+                <label>Salary Type</label>
+
+                <select asp-for="SalaryType"
+                        class="form-select">
+
+                    <option>Annual</option>
+
+                    <option>Monthly</option>
+
+                    <option>Weekly</option>
+
+                    <option>Hourly</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="card shadow-sm mb-4">
+
+    <div class="card-header bg-info text-white">
+
+        <h5 class="mb-0">
+
+            Job Location
+
+        </h5>
+
+    </div>
+
+    <div class="card-body">
+
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+
+                <label asp-for="Country"></label>
+
+                <input asp-for="Country"
+                       class="form-control"
+                       placeholder="Country" />
+
+            </div>
+
+            <div class="col-md-4 mb-3">
+
+                <label asp-for="State"></label>
+
+                <input asp-for="State"
+                       class="form-control"
+                       placeholder="State" />
+
+            </div>
+
+            <div class="col-md-4 mb-3">
+
+                <label asp-for="City"></label>
+
+                <input asp-for="City"
+                       class="form-control"
+                       placeholder="City" />
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="card shadow-sm mb-4">
+
+    <div class="card-header bg-warning">
+
+        <h5 class="mb-0 text-dark">
+            Job Details
+        </h5>
+
+    </div>
+
+    <div class="card-body">
+
+        <div class="mb-3">
+
+            <label asp-for="Skills"></label>
+
+            <input asp-for="Skills"
+                   class="form-control"
+                   placeholder="Example: ASP.NET Core, SQL Server, Azure" />
+
+        </div>
+
+        <div class="mb-3">
+
+            <label asp-for="Description"></label>
+
+            <textarea asp-for="Description"
+                      rows="6"
+                      class="form-control"></textarea>
+
+        </div>
+
+        <div class="mb-3">
+
+            <label asp-for="Responsibilities"></label>
+
+            <textarea asp-for="Responsibilities"
+                      rows="5"
+                      class="form-control"></textarea>
+
+        </div>
+
+        <div class="mb-3">
+
+            <label asp-for="Qualifications"></label>
+
+            <textarea asp-for="Qualifications"
+                      rows="5"
+                      class="form-control"></textarea>
+
+        </div>
+
+        <div class="mb-3">
+
+            <label asp-for="Benefits"></label>
+
+            <textarea asp-for="Benefits"
+                      rows="5"
+                      class="form-control"></textarea>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="card shadow-sm mb-4">
+
+    <div class="card-header bg-secondary text-white">
+
+        <h5 class="mb-0">
+
+            Application Settings
+
+        </h5>
+
+    </div>
+
+    <div class="card-body">
+
+        <div class="row">
+
+            <div class="col-md-6 mb-3">
+
+                <label asp-for="Vacancy"></label>
+
+                <input asp-for="Vacancy"
+                       class="form-control" />
+
+            </div>
+
+            <div class="col-md-6 mb-3">
+
+                <label asp-for="LastDateToApply"></label>
+
+                <input asp-for="LastDateToApply"
+                       type="date"
+                       class="form-control" />
+
+            </div>
+
+        </div>
+
+        <div class="form-check mt-3">
+
+            <input asp-for="IsPublished"
+                   class="form-check-input" />
+
+            <label asp-for="IsPublished"
+                   class="form-check-label">
+
+                Publish Job Immediately
+
+            </label>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="d-flex justify-content-end gap-3">
+
+    <button type="submit"
+            class="btn btn-outline-secondary">
+
+        Save Draft
+
+    </button>
+
+    <button type="submit"
+            class="btn btn-success">
+
+        Publish Job
+
+    </button>
+
+</div>
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial" />
+}

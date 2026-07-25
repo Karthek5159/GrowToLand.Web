@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>@ViewData["Title"] - GrowToLand Employer</title>
+
+    <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/css/theme.css" rel="stylesheet" />
+    <link href="~/css/employer-layout.css" rel="stylesheet" />
+    <link href="~/css/employer-sidebar.css" rel="stylesheet" />
+    <link href="~/css/employer-topbar.css" rel="stylesheet" />
+    <link href="~/css/employer-dashboard.css" rel="stylesheet" />
+    <link href="~/css/employer-responsive.css" rel="stylesheet" />
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-wrapper">
+
+        @await Html.PartialAsync("_EmployerSidebar")
+
+        <div class="dashboard-content">
+
+            @await Html.PartialAsync("_EmployerTopbar")
+
+            <div class="dashboard-body">
+
+                @RenderBody()
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

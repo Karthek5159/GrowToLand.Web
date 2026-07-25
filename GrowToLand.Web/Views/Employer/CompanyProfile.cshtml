@@ -1,0 +1,172 @@
+﻿@model GrowToLand.Web.ViewModels.CompanyViewModel
+
+@{
+    Layout = "_EmployerLayout";
+    ViewData["Title"] = "Company Profile";
+}
+
+<div class="container-fluid">
+
+    <div class="dashboard-box">
+
+        <h2 class="mb-4">Company Profile</h2>
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">
+                @TempData["Success"]
+            </div>
+        }
+
+        <form asp-action="CompanyProfile" method="post" enctype="multipart/form-data">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CompanyName" class="form-label"></label>
+                    <input asp-for="CompanyName" class="form-control" />
+                    <span asp-validation-for="CompanyName" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Tagline" class="form-label"></label>
+                    <input asp-for="Tagline" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Industry" class="form-label"></label>
+                    <input asp-for="Industry" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CompanySize" class="form-label"></label>
+                    <input asp-for="CompanySize" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="FoundedYear" class="form-label"></label>
+                    <input asp-for="FoundedYear" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Website" class="form-label"></label>
+                    <input asp-for="Website" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Email" class="form-label"></label>
+                    <input asp-for="Email" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Phone" class="form-label"></label>
+                    <input asp-for="Phone" class="form-control" />
+                </div>
+
+                <div class="col-12 mb-3">
+                    <label asp-for="Description" class="form-label"></label>
+                    <textarea asp-for="Description" rows="4" class="form-control"></textarea>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label asp-for="Country" class="form-label"></label>
+                    <input asp-for="Country" class="form-control" />
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label asp-for="State" class="form-label"></label>
+                    <input asp-for="State" class="form-control" />
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label asp-for="City" class="form-label"></label>
+                    <input asp-for="City" class="form-control" />
+                </div>
+
+                <div class="col-md-8 mb-3">
+                    <label asp-for="Address" class="form-label"></label>
+                    <input asp-for="Address" class="form-control" />
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label asp-for="ZipCode" class="form-label"></label>
+                    <input asp-for="ZipCode" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="LinkedIn" class="form-label"></label>
+                    <input asp-for="LinkedIn" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Facebook" class="form-label"></label>
+                    <input asp-for="Facebook" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Instagram" class="form-label"></label>
+                    <input asp-for="Instagram" class="form-control" />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Twitter" class="form-label"></label>
+                    <input asp-for="Twitter" class="form-control" />
+                </div>
+
+                <div class="col-md-12 mb-4">
+
+                    <label class="form-label fw-bold">
+                        Company Logo
+                    </label>
+
+                    <div class="text-center mb-3">
+
+                        <img id="logoPreview"
+                             src="@(string.IsNullOrEmpty(Model.ExistingLogo)
+                                            ? "/images/default-company.png"
+                                            : Model.ExistingLogo)"
+                             class="rounded border shadow"
+                             style="width:180px;height:180px;object-fit:contain;" />
+
+                    </div>
+
+                    <input asp-for="Logo"
+                           type="file"
+                           class="form-control"
+                           accept=".png,.jpg,.jpeg,.webp"
+                           onchange="previewLogo(event)" />
+
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-success btn-lg">
+                Save Company Profile
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        function previewLogo(event)
+        {
+            const reader = new FileReader();
+
+            reader.onload = function ()
+            {
+                document.getElementById("logoPreview").src = reader.result;
+            }
+
+            reader.readAsDataURL(event.target.files[0]);
+        }
+    </script>
+}

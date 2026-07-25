@@ -1,0 +1,90 @@
+﻿.register-page {
+    background: #08111f;
+    min-height: 100vh;
+    padding: 80px 0;
+}
+
+.register-card {
+    background: #111827;
+    border-radius: 20px;
+    padding: 45px;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,.4);
+}
+
+    .register-card h2 {
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .register-card p {
+        color: #94A3B8;
+        margin-bottom: 30px;
+    }
+
+    .register-card label {
+        margin-bottom: 8px;
+    }
+
+    .register-card .form-control,
+    .register-card .form-select {
+        height: 55px;
+        border-radius: 12px;
+    }
+
+.btn-register-main {
+    height: 55px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg,#10B981,#2563EB);
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+    .btn-register-main:hover {
+        color: white;
+        transform: translateY(-2px);
+    }
+
+.password-rules {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+    .password-rules div {
+        margin-bottom: 6px;
+        color: #94A3B8;
+    }
+
+.rule-valid {
+    color: #10B981 !important;
+}
+
+.rule-invalid {
+    color: #EF4444 !important;
+}
+
+#passwordStrength {
+    font-size: 15px;
+}
+
+.strength-weak {
+    color: #EF4444;
+}
+
+.strength-medium {
+    color: #F59E0B;
+}
+
+.strength-strong {
+    color: #10B981;
+}
+
+.match-success {
+    color: #10B981;
+}
+
+.match-error {
+    color: #EF4444;
+}
